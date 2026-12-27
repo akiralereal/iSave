@@ -2,6 +2,8 @@
 
 [English](README.md) | **中文**
 
+![iSave 视频与图片下载工具，适用于 macOS](.github/isave-cover.webp)
+
 ## ☕ 打赏支持 / Buy Me a Coffee
 
 > 如果这个项目对你有帮助，欢迎支持一下 :)
