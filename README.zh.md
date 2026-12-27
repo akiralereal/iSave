@@ -2,7 +2,7 @@
 
 [English](README.md) | **中文**
 
-![iSave 视频与图片下载工具，适用于 macOS](.github/isave-cover.webp)
+![iSave 视频与图片下载工具，适用于 macOS](https://cdn.jsdelivr.net/gh/akiralereal/iSave@9174896/.github/isave-cover.webp)
 
 ## ☕ 打赏支持 / Buy Me a Coffee
 
@@ -31,7 +31,7 @@
 
 ---
 
-<p align="center"><a href="https://ifansclub.com/"><img src="iSave/Resources/ifansclub.svg" alt="iFansClub" width="180" /></a></p>
+<p align="center"><a href="https://ifansclub.com/"><img src="https://cdn.jsdelivr.net/gh/akiralereal/iSave@9174896/iSave/Resources/ifansclub.svg" alt="iFansClub" width="180" /></a></p>
 <p align="center"><strong>如果你想关注更多，可以访问 iFans Club：</strong></p>
 <p align="center"><a href="https://ifansclub.com/"><img alt="访问 iFans Club" src="https://img.shields.io/badge/VISIT-IFANSCLUB-57F2D2?style=for-the-badge&labelColor=1CCBA8&color=57F2D2" /></a></p>
 <p align="center"><a href="https://ifansclub.com/"><code>https://ifansclub.com/</code></a></p>
@@ -40,7 +40,7 @@
 
 内置 [yt-dlp](https://github.com/yt-dlp/yt-dlp)、[ffmpeg](https://ffmpeg.org/)、[gallery-dl](https://github.com/mikf/gallery-dl)，开箱即用，无需额外安装。
 
-![iSave 截图](iSave/Resources/isave-zh.jpg)
+![iSave 截图](https://cdn.jsdelivr.net/gh/akiralereal/iSave@9174896/iSave/Resources/isave-zh.jpg)
 
 ---
 
